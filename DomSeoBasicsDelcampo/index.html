@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Hobbies - Sleeping & Gaming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h1>My Hobbies</h1>
+    </nav>
+
+    <section class="intro">
+        <p id="myParagraph">
+            I love sleeping because it recharges my energy, and playing games because it makes life fun and exciting!
+        </p>
+    </section>
+
+    <section class="button-bar">
+        <button onclick="changeText()">Change Description</button>
+        <button onclick="addListItem()">Add Hobby</button>
+        <button onclick="removeHobby()">Remove Hobby</button>
+    </section>
+
+    <section class="hobby-grid">
+ 
+        <div class="hobby-card">
+            <img src="sleep.jpg" alt="Sleeping">
+            <h2>Sleeping 😴</h2>
+            <ul id="sleepList">
+                <li>Taking long naps</li>
+                <li>Dreaming about adventures</li>
+            </ul>
+        </div>
+
+        <div class="hobby-card">
+            <img src="gaming.jpg" alt="Gaming">
+            <h2>Playing Games 🎮</h2>
+            <ul id="gameList">
+                <li>Playing online with friends</li>
+                <li>Exploring new game worlds</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>DOM and SEO</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

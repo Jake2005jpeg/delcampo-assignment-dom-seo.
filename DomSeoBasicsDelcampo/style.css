@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fdfdfd;
+    color: #333;
+    line-height: 1.6;
+}
+
+nav {
+    background: #4cafef;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.intro {
+    text-align: center;
+    margin: 20px auto;
+    max-width: 700px;
+    font-size: 1.2rem;
+    padding: 0 15px;
+}
+
+.button-bar {
+    text-align: center;
+    margin: 20px;
+}
+
+.button-bar button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: 2px solid #4cafef;
+    border-radius: 8px;
+    background: white;
+    color: #4cafef;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button-bar button:hover {
+    background: #4cafef;
+    color: white;
+}
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.hobby-card {
+    background: #e9f7f6;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.hobby-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.hobby-card h2 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style: square;
+    padding-left: 20px;
+    text-align: left;
+}
+
+footer {
+    background: #4cafef;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
